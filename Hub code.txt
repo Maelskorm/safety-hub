@@ -1,0 +1,3019 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psychosocial Safety Hub | Bupa ANZ</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800;900&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bupa-blue: #0B3C6E;
+    --bupa-mid-blue: #1A5C9A;
+    --bupa-light-blue: #2E9BD6;
+    --bupa-pale-blue: #E8F4FB;
+    --bupa-very-pale: #F0F8FF;
+    --bupa-teal: #00A3A3;
+    --bupa-green: #3AB54A;
+    --bupa-orange: #F07820;
+    --bupa-purple: #6B3FA0;
+    --bupa-coral: #E85C5C;
+    --white: #FFFFFF;
+    --light-grey: #F5F6F8;
+    --mid-grey: #D0D6DE;
+    --dark-grey: #4A5568;
+    --text-dark: #1A2B3C;
+    --shadow: 0 4px 20px rgba(11,60,110,0.10);
+    --shadow-hover: 0 8px 32px rgba(11,60,110,0.18);
+    --radius: 12px;
+    --radius-lg: 20px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Nunito Sans', sans-serif;
+    color: var(--text-dark);
+    background: var(--white);
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  /* ======================== TOP NAV ======================== */
+  .top-bar {
+    background: var(--bupa-blue);
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+
+  .logo-area {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .bupa-logo-box {
+    background: var(--bupa-light-blue);
+    width: 46px;
+    height: 46px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 18px;
+    color: white;
+    letter-spacing: -0.5px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .bupa-logo-box::before {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    right: -4px;
+    width: 18px;
+    height: 3px;
+    background: var(--bupa-green);
+    border-radius: 2px;
+  }
+
+  .hub-title-nav {
+    color: white;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 0.01em;
+  }
+
+  .hub-title-nav span {
+    color: var(--bupa-light-blue);
+    font-weight: 300;
+    margin-left: 6px;
+  }
+
+  .top-nav-links {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+  }
+
+  .top-nav-links a {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 6px;
+    transition: all 0.2s;
+    cursor: pointer;
+  }
+
+  .top-nav-links a:hover,
+  .top-nav-links a.active {
+    background: rgba(255,255,255,0.12);
+    color: white;
+  }
+
+  /* ======================== HERO ======================== */
+  .hero {
+    background: linear-gradient(135deg, var(--bupa-blue) 0%, var(--bupa-mid-blue) 50%, #1a7ab8 100%);
+    padding: 72px 40px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background: rgba(46,155,214,0.12);
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -80px;
+    right: 160px;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: rgba(0,163,163,0.10);
+  }
+
+  .hero-squares {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 300px;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    opacity: 0.06;
+  }
+
+  .hero-square {
+    background: white;
+    margin: 2px;
+  }
+
+  .hero-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 50px;
+    padding: 6px 16px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.9);
+    font-weight: 600;
+    margin-bottom: 24px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .hero-badge::before {
+    content: '🛡️';
+    font-size: 14px;
+  }
+
+  .hero h1 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 46px;
+    font-weight: 900;
+    color: white;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    max-width: 680px;
+  }
+
+  .hero h1 em {
+    font-style: normal;
+    color: var(--bupa-light-blue);
+  }
+
+  .hero-sub {
+    font-size: 17px;
+    color: rgba(255,255,255,0.85);
+    max-width: 620px;
+    margin-bottom: 36px;
+    line-height: 1.7;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .btn-primary {
+    background: var(--white);
+    color: var(--bupa-blue);
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 14px;
+    padding: 13px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+  }
+
+  .btn-primary:hover {
+    background: var(--bupa-pale-blue);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: white;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 2px solid rgba(255,255,255,0.4);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .btn-outline:hover {
+    border-color: rgba(255,255,255,0.8);
+    background: rgba(255,255,255,0.08);
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 40px;
+    margin-top: 48px;
+    padding-top: 36px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+  }
+
+  .hero-stat-item {
+    text-align: left;
+  }
+
+  .hero-stat-num {
+    font-family: 'Nunito', sans-serif;
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--bupa-light-blue);
+    display: block;
+  }
+
+  .hero-stat-label {
+    font-size: 12px;
+    color: rgba(255,255,255,0.7);
+    font-weight: 600;
+    letter-spacing: 0.03em;
+  }
+
+  /* ======================== ALERT BANNER ======================== */
+  .alert-banner {
+    background: linear-gradient(90deg, #FFF8E7 0%, #FFFDF5 100%);
+    border-left: 5px solid var(--bupa-orange);
+    padding: 18px 40px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .alert-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  .alert-text {
+    font-size: 14px;
+    color: var(--text-dark);
+  }
+
+  .alert-text strong {
+    color: #C85A00;
+  }
+
+  .alert-link {
+    color: var(--bupa-mid-blue);
+    font-weight: 700;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  /* ======================== MAIN LAYOUT ======================== */
+  .main-content {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+
+  section {
+    padding: 60px 0;
+  }
+
+  .section-header {
+    margin-bottom: 36px;
+  }
+
+  .section-eyebrow {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--bupa-light-blue);
+    margin-bottom: 8px;
+  }
+
+  .section-title {
+    font-family: 'Nunito', sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--bupa-blue);
+    margin-bottom: 12px;
+  }
+
+  .section-sub {
+    font-size: 15px;
+    color: var(--dark-grey);
+    max-width: 680px;
+    line-height: 1.7;
+  }
+
+  /* ======================== QUICK ACCESS ======================== */
+  .quick-access {
+    background: var(--light-grey);
+    border-bottom: 3px solid var(--bupa-pale-blue);
+  }
+
+  .quick-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+  }
+
+  .quick-card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 24px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.25s;
+    border: 2px solid transparent;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    text-decoration: none;
+    display: block;
+  }
+
+  .quick-card:hover {
+    border-color: var(--bupa-light-blue);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+  }
+
+  .quick-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin: 0 auto 12px;
+  }
+
+  .quick-card-title {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 13px;
+    color: var(--bupa-blue);
+    line-height: 1.3;
+  }
+
+  /* ======================== ABOUT SECTION ======================== */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+
+  .about-text p {
+    font-size: 15px;
+    color: var(--dark-grey);
+    margin-bottom: 16px;
+    line-height: 1.75;
+  }
+
+  .about-text p:first-child {
+    font-size: 17px;
+    color: var(--text-dark);
+    font-weight: 600;
+  }
+
+  .legal-box {
+    background: var(--bupa-very-pale);
+    border: 1.5px solid #C5DFF0;
+    border-radius: var(--radius);
+    padding: 28px;
+  }
+
+  .legal-box h4 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--bupa-blue);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .legal-item {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 14px;
+    align-items: flex-start;
+  }
+
+  .legal-num {
+    background: var(--bupa-mid-blue);
+    color: white;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 800;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .legal-item-text {
+    font-size: 13px;
+    color: var(--text-dark);
+    line-height: 1.6;
+  }
+
+  .legal-item-text strong {
+    color: var(--bupa-blue);
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  /* ======================== HAZARDS ======================== */
+  .hazards-section { background: var(--light-grey); }
+
+  .hazards-intro {
+    background: var(--bupa-blue);
+    color: white;
+    border-radius: var(--radius-lg);
+    padding: 32px 36px;
+    margin-bottom: 32px;
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+  }
+
+  .hazards-intro-icon {
+    font-size: 36px;
+    flex-shrink: 0;
+  }
+
+  .hazards-intro h3 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 19px;
+    font-weight: 800;
+    margin-bottom: 8px;
+  }
+
+  .hazards-intro p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.65;
+  }
+
+  .hazards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+
+  .hazard-card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 22px 20px;
+    border-top: 4px solid var(--color);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    transition: all 0.2s;
+  }
+
+  .hazard-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-2px);
+  }
+
+  .hazard-icon {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+
+  .hazard-card h4 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 14px;
+    color: var(--bupa-blue);
+    margin-bottom: 6px;
+  }
+
+  .hazard-card p {
+    font-size: 12.5px;
+    color: var(--dark-grey);
+    line-height: 1.6;
+  }
+
+  .hazard-tag {
+    display: inline-block;
+    background: var(--bupa-pale-blue);
+    color: var(--bupa-mid-blue);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-top: 8px;
+  }
+
+  /* ======================== CONTROLS ======================== */
+  .controls-section {}
+
+  .hierarchy-visual {
+    background: linear-gradient(135deg, var(--bupa-blue), var(--bupa-mid-blue));
+    border-radius: var(--radius-lg);
+    padding: 36px;
+    color: white;
+    margin-bottom: 36px;
+  }
+
+  .hierarchy-visual h3 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .hierarchy-steps {
+    display: flex;
+    gap: 0;
+  }
+
+  .h-step {
+    flex: 1;
+    padding: 20px 16px;
+    border-radius: var(--radius);
+    background: rgba(255,255,255,0.08);
+    margin: 0 4px;
+    text-align: center;
+    position: relative;
+    border: 1px solid rgba(255,255,255,0.15);
+  }
+
+  .h-step.priority-1 { background: rgba(46,155,214,0.25); border-color: rgba(46,155,214,0.5); }
+  .h-step.priority-2 { background: rgba(0,163,163,0.2); border-color: rgba(0,163,163,0.4); }
+  .h-step.priority-3 { background: rgba(255,255,255,0.06); }
+
+  .h-step-num {
+    font-family: 'Nunito', sans-serif;
+    font-size: 28px;
+    font-weight: 900;
+    opacity: 0.4;
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .h-step-title {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 13px;
+    margin-bottom: 6px;
+    display: block;
+  }
+
+  .h-step-desc {
+    font-size: 11.5px;
+    opacity: 0.8;
+    line-height: 1.5;
+  }
+
+  .h-step-badge {
+    background: rgba(255,255,255,0.2);
+    border-radius: 50px;
+    font-size: 10px;
+    padding: 2px 10px;
+    margin-top: 8px;
+    display: inline-block;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+
+  .controls-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .control-block {
+    border-radius: var(--radius);
+    padding: 28px;
+    border: 1.5px solid var(--mid-grey);
+  }
+
+  .control-block h4 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+    color: var(--bupa-blue);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .control-list {
+    list-style: none;
+  }
+
+  .control-list li {
+    font-size: 13.5px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--mid-grey);
+    color: var(--dark-grey);
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    line-height: 1.5;
+  }
+
+  .control-list li::before {
+    content: '✓';
+    color: var(--bupa-green);
+    font-weight: 800;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .control-list li:last-child { border-bottom: none; }
+
+  /* ======================== ROLES ======================== */
+  .roles-section { background: var(--light-grey); }
+
+  .roles-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+  }
+
+  .role-tab {
+    padding: 10px 22px;
+    border-radius: 50px;
+    background: white;
+    border: 2px solid var(--mid-grey);
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: var(--dark-grey);
+  }
+
+  .role-tab.active,
+  .role-tab:hover {
+    background: var(--bupa-blue);
+    border-color: var(--bupa-blue);
+    color: white;
+  }
+
+  .role-panel {
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 36px;
+    box-shadow: var(--shadow);
+  }
+
+  .role-panel h3 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 22px;
+    color: var(--bupa-blue);
+    margin-bottom: 8px;
+  }
+
+  .role-panel .role-desc {
+    font-size: 14px;
+    color: var(--dark-grey);
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--bupa-pale-blue);
+    line-height: 1.7;
+  }
+
+  .role-responsibilities {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .resp-col h5 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 13px;
+    color: var(--bupa-mid-blue);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 12px;
+  }
+
+  .resp-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: flex-start;
+  }
+
+  .resp-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--bupa-light-blue);
+    flex-shrink: 0;
+    margin-top: 6px;
+  }
+
+  .resp-item p {
+    font-size: 13.5px;
+    color: var(--text-dark);
+    line-height: 1.55;
+  }
+
+  /* ======================== PREVENTION PLANS ======================== */
+  .plans-section {}
+
+  .plan-highlight-box {
+    background: linear-gradient(135deg, #E8F8F5, #EBF5FF);
+    border: 2px solid #A8DDD2;
+    border-radius: var(--radius-lg);
+    padding: 32px 36px;
+    margin-bottom: 32px;
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+  }
+
+  .plan-highlight-box .icon {
+    font-size: 32px;
+    flex-shrink: 0;
+  }
+
+  .plan-highlight-box h4 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+    color: var(--bupa-blue);
+    margin-bottom: 8px;
+  }
+
+  .plan-highlight-box p {
+    font-size: 13.5px;
+    color: var(--dark-grey);
+    line-height: 1.65;
+  }
+
+  .plans-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 14px;
+  }
+
+  .plan-card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 20px 16px;
+    text-align: center;
+    border: 2px solid var(--mid-grey);
+    transition: all 0.2s;
+    cursor: pointer;
+  }
+
+  .plan-card:hover {
+    border-color: var(--bupa-light-blue);
+    box-shadow: var(--shadow);
+  }
+
+  .plan-card-icon {
+    font-size: 28px;
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  .plan-card h5 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 12.5px;
+    color: var(--bupa-blue);
+    margin-bottom: 6px;
+    line-height: 1.3;
+  }
+
+  .plan-card p {
+    font-size: 11px;
+    color: var(--dark-grey);
+    line-height: 1.5;
+  }
+
+  .plan-card .template-btn {
+    display: inline-block;
+    margin-top: 10px;
+    background: var(--bupa-pale-blue);
+    color: var(--bupa-mid-blue);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 50px;
+  }
+
+  /* ======================== REPORTING ======================== */
+  .reporting-section { background: var(--light-grey); }
+
+  .report-flow {
+    display: flex;
+    gap: 0;
+    margin-bottom: 36px;
+    position: relative;
+  }
+
+  .report-flow::before {
+    content: '';
+    position: absolute;
+    top: 40px;
+    left: 70px;
+    right: 70px;
+    height: 2px;
+    background: var(--bupa-light-blue);
+    z-index: 0;
+  }
+
+  .report-step {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  .report-step-circle {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: var(--bupa-blue);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 14px;
+    font-size: 28px;
+    border: 4px solid var(--light-grey);
+    box-shadow: 0 0 0 3px var(--bupa-light-blue);
+  }
+
+  .report-step h5 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 13px;
+    color: var(--bupa-blue);
+    margin-bottom: 6px;
+  }
+
+  .report-step p {
+    font-size: 12px;
+    color: var(--dark-grey);
+    line-height: 1.5;
+    padding: 0 8px;
+  }
+
+  .reporting-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .report-box {
+    background: white;
+    border-radius: var(--radius);
+    padding: 28px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+
+  .report-box h4 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+    color: var(--bupa-blue);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .report-box p {
+    font-size: 13.5px;
+    color: var(--dark-grey);
+    line-height: 1.65;
+    margin-bottom: 10px;
+  }
+
+  .report-callout {
+    background: #FFF5F0;
+    border: 1.5px solid #FBBDA0;
+    border-radius: 8px;
+    padding: 14px 16px;
+    font-size: 13px;
+    color: #7A3010;
+    line-height: 1.6;
+    margin-top: 12px;
+  }
+
+  /* ======================== SUPPORT ======================== */
+  .support-section {}
+
+  .support-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 28px;
+  }
+
+  .support-card {
+    border-radius: var(--radius);
+    padding: 28px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .support-card::before {
+    content: '';
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.1);
+  }
+
+  .support-card h4 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+    color: white;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .support-card p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.88);
+    line-height: 1.65;
+    margin-bottom: 16px;
+  }
+
+  .support-contact {
+    background: rgba(255,255,255,0.15);
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 13px;
+    color: white;
+    font-weight: 600;
+  }
+
+  .support-contact span {
+    display: block;
+    font-size: 18px;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    margin-top: 2px;
+  }
+
+  .support-blue { background: linear-gradient(135deg, var(--bupa-mid-blue), var(--bupa-light-blue)); }
+  .support-teal { background: linear-gradient(135deg, var(--bupa-teal), #00C7C7); }
+  .support-purple { background: linear-gradient(135deg, var(--bupa-purple), #9B6FD0); }
+
+  .crisis-strip {
+    background: #FFF2F2;
+    border: 2px solid var(--bupa-coral);
+    border-radius: var(--radius);
+    padding: 20px 28px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .crisis-strip .crisis-icon {
+    font-size: 28px;
+    flex-shrink: 0;
+  }
+
+  .crisis-strip h5 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 14px;
+    color: var(--bupa-coral);
+    margin-bottom: 4px;
+  }
+
+  .crisis-strip p {
+    font-size: 13px;
+    color: var(--dark-grey);
+  }
+
+  .crisis-numbers {
+    display: flex;
+    gap: 20px;
+    margin-left: auto;
+    flex-shrink: 0;
+  }
+
+  .crisis-num {
+    text-align: center;
+  }
+
+  .crisis-num .num {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 18px;
+    color: var(--bupa-coral);
+    display: block;
+  }
+
+  .crisis-num .label {
+    font-size: 11px;
+    color: var(--dark-grey);
+  }
+
+  /* ======================== RESOURCES ======================== */
+  .resources-section { background: var(--light-grey); }
+
+  .resources-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+  .resource-card {
+    background: white;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    transition: all 0.2s;
+    cursor: pointer;
+    text-decoration: none;
+    display: block;
+    color: inherit;
+  }
+
+  .resource-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+  }
+
+  .resource-card-top {
+    height: 10px;
+    background: var(--accent);
+  }
+
+  .resource-card-body {
+    padding: 20px;
+  }
+
+  .resource-type {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--dark-grey);
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .resource-card-body h5 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 14px;
+    color: var(--bupa-blue);
+    margin-bottom: 8px;
+    line-height: 1.35;
+  }
+
+  .resource-card-body p {
+    font-size: 12px;
+    color: var(--dark-grey);
+    line-height: 1.6;
+  }
+
+  .resource-action {
+    margin-top: 14px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--bupa-light-blue);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  /* ======================== WELLBEING INDEX ======================== */
+  .wellbeing-section {}
+
+  .wellbeing-card-main {
+    background: linear-gradient(135deg, var(--bupa-blue), #1a4d7e);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 28px;
+  }
+
+  .wellbeing-card-main h3 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 24px;
+    margin-bottom: 12px;
+  }
+
+  .wellbeing-card-main p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.7;
+    max-width: 520px;
+    margin-bottom: 20px;
+  }
+
+  .pulse-btn {
+    background: var(--bupa-green);
+    color: white;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 14px;
+    padding: 13px 26px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+  }
+
+  .pulse-btn:hover {
+    background: #2DA03C;
+    transform: translateY(-1px);
+  }
+
+  .wellbeing-score-visual {
+    text-align: center;
+    flex-shrink: 0;
+  }
+
+  .score-ring {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: conic-gradient(var(--bupa-green) 0% 72%, rgba(255,255,255,0.15) 72% 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px;
+    position: relative;
+  }
+
+  .score-ring::before {
+    content: '';
+    position: absolute;
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background: var(--bupa-blue);
+  }
+
+  .score-inner {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+  }
+
+  .score-inner .score-num {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 900;
+    font-size: 26px;
+    display: block;
+  }
+
+  .score-inner .score-label {
+    font-size: 10px;
+    opacity: 0.7;
+  }
+
+  .score-caption {
+    font-size: 12px;
+    color: rgba(255,255,255,0.7);
+  }
+
+  .dimensions-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+
+  .dimension-card {
+    background: white;
+    border-radius: var(--radius);
+    padding: 22px 18px;
+    border-left: 4px solid var(--color);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  }
+
+  .dimension-card h5 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 13px;
+    color: var(--bupa-blue);
+    margin-bottom: 6px;
+  }
+
+  .dimension-card p {
+    font-size: 12px;
+    color: var(--dark-grey);
+    line-height: 1.55;
+    margin-bottom: 10px;
+  }
+
+  .dim-progress {
+    height: 6px;
+    background: var(--mid-grey);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  .dim-bar {
+    height: 100%;
+    background: var(--color);
+    border-radius: 3px;
+    width: var(--pct);
+  }
+
+  /* ======================== TRAINING ======================== */
+  .training-section { background: var(--light-grey); }
+
+  .training-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .training-card {
+    background: white;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  }
+
+  .training-header {
+    background: var(--bg);
+    padding: 24px 22px;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .training-icon-wrap {
+    font-size: 28px;
+    flex-shrink: 0;
+  }
+
+  .training-header-text h4 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+    color: white;
+    margin-bottom: 4px;
+  }
+
+  .training-header-text .audience {
+    font-size: 11px;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    padding: 2px 10px;
+    border-radius: 50px;
+    font-weight: 700;
+    display: inline-block;
+  }
+
+  .training-body {
+    padding: 22px;
+  }
+
+  .training-body p {
+    font-size: 13px;
+    color: var(--dark-grey);
+    line-height: 1.65;
+    margin-bottom: 14px;
+  }
+
+  .training-meta {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+
+  .training-meta-item {
+    font-size: 12px;
+    color: var(--dark-grey);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .training-meta-item strong {
+    color: var(--bupa-blue);
+    font-weight: 700;
+  }
+
+  .training-btn {
+    width: 100%;
+    padding: 11px;
+    background: var(--bupa-blue);
+    color: white;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 13px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .training-btn:hover {
+    background: var(--bupa-mid-blue);
+  }
+
+  /* ======================== REGULATORY ======================== */
+  .regulatory-section {}
+
+  .reg-card-main {
+    background: var(--bupa-blue);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    color: white;
+    margin-bottom: 28px;
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+  }
+
+  .reg-card-main .reg-icon {
+    font-size: 48px;
+    flex-shrink: 0;
+  }
+
+  .reg-card-main h3 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 22px;
+    font-weight: 900;
+    margin-bottom: 12px;
+  }
+
+  .reg-card-main p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.7;
+    margin-bottom: 12px;
+  }
+
+  .reg-links {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .reg-link {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 7px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s;
+    text-decoration: none;
+  }
+
+  .reg-link:hover {
+    background: rgba(255,255,255,0.2);
+  }
+
+  .jurisdiction-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .jurisdiction-card {
+    border-radius: var(--radius);
+    padding: 28px;
+    border: 2px solid var(--mid-grey);
+    background: white;
+  }
+
+  .jurisdiction-card h4 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+    color: var(--bupa-blue);
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .jurisdiction-subtitle {
+    font-size: 12px;
+    color: var(--dark-grey);
+    margin-bottom: 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--mid-grey);
+  }
+
+  .reg-obligation {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: flex-start;
+  }
+
+  .reg-obligation-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--bupa-light-blue);
+    flex-shrink: 0;
+    margin-top: 5px;
+  }
+
+  .reg-obligation p {
+    font-size: 13px;
+    color: var(--text-dark);
+    line-height: 1.55;
+  }
+
+  .reg-obligation p strong {
+    color: var(--bupa-blue);
+  }
+
+  .compliance-checklist {
+    background: linear-gradient(135deg, #EBF5FF, #F0FBF5);
+    border-radius: var(--radius);
+    padding: 28px;
+    border: 1.5px solid #B0D8EE;
+    margin-top: 24px;
+  }
+
+  .compliance-checklist h4 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+    color: var(--bupa-blue);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .checklist-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+  }
+
+  .checklist-item {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    background: white;
+    border-radius: 8px;
+    padding: 12px 14px;
+    border: 1px solid var(--mid-grey);
+  }
+
+  .checklist-item .check {
+    color: var(--bupa-green);
+    font-size: 14px;
+    font-weight: 900;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .checklist-item p {
+    font-size: 12.5px;
+    color: var(--text-dark);
+    line-height: 1.5;
+  }
+
+  /* ======================== FOOTER ======================== */
+  .hub-footer {
+    background: var(--bupa-blue);
+    color: white;
+    padding: 48px 40px 32px;
+    margin-top: 0;
+  }
+
+  .footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+  }
+
+  .footer-col h5 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--bupa-light-blue);
+    margin-bottom: 14px;
+  }
+
+  .footer-col p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.7;
+  }
+
+  .footer-col ul {
+    list-style: none;
+  }
+
+  .footer-col ul li {
+    margin-bottom: 8px;
+  }
+
+  .footer-col ul li a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s;
+    cursor: pointer;
+  }
+
+  .footer-col ul li a:hover {
+    color: white;
+  }
+
+  .footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .footer-bottom-left {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+  }
+
+  .footer-bottom-right {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .footer-bottom-right a {
+    color: rgba(255,255,255,0.5);
+    font-size: 12px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+
+  .footer-bottom-right a:hover {
+    color: rgba(255,255,255,0.9);
+  }
+
+  /* ======================== UTILITIES ======================== */
+  .divider {
+    height: 2px;
+    background: linear-gradient(90deg, var(--bupa-blue), var(--bupa-light-blue), transparent);
+    border: none;
+    margin: 0;
+  }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: var(--bupa-pale-blue);
+    color: var(--bupa-mid-blue);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .reg-tag {
+    background: #FFF0E6;
+    color: #C85A00;
+  }
+
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  /* ======================== STICKY CTA STRIP ======================== */
+  .sticky-help {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    z-index: 200;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-end;
+  }
+
+  .sticky-btn {
+    background: var(--bupa-coral);
+    color: white;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 13px;
+    padding: 12px 20px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(232,92,92,0.45);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+    text-decoration: none;
+  }
+
+  .sticky-btn:hover {
+    background: #D04040;
+    transform: translateY(-2px);
+  }
+
+  .sticky-btn.blue {
+    background: var(--bupa-blue);
+    box-shadow: 0 4px 16px rgba(11,60,110,0.35);
+  }
+
+  .sticky-btn.blue:hover {
+    background: var(--bupa-mid-blue);
+  }
+
+  /* Smooth anchor behaviour for SharePoint-like tabs */
+  html { scroll-behavior: smooth; }
+
+  @media print {
+    .top-bar, .sticky-help { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== TOP NAVIGATION ===== -->
+<nav class="top-bar">
+  <div class="logo-area">
+    <div class="bupa-logo-box">bupa</div>
+    <div class="hub-title-nav">Psychosocial Safety Hub <span>| Bupa ANZ</span></div>
+  </div>
+  <div class="top-nav-links">
+    <a href="#understand" class="active">Understand</a>
+    <a href="#hazards">Hazards</a>
+    <a href="#controls">Controls</a>
+    <a href="#roles">My Role</a>
+    <a href="#reporting">Reporting</a>
+    <a href="#support">Support</a>
+    <a href="#resources">Resources</a>
+    <a href="#regulatory">Regulatory</a>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="hero-squares">
+    <div class="hero-square"></div><div class="hero-square"></div>
+    <div class="hero-square"></div><div class="hero-square"></div>
+    <div class="hero-square"></div><div class="hero-square"></div>
+    <div class="hero-square"></div><div class="hero-square"></div>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-badge">Bupa ANZ Psychosocial Safety Hub</div>
+    <h1>Psychological Safety<br>is <em>Everyone's</em> Business</h1>
+    <p class="hero-sub">Everything you need to understand, prevent, and respond to psychosocial hazards at Bupa — grounded in plain language and aligned to our legal obligations across Australia and New Zealand.</p>
+    <div class="hero-actions">
+      <a href="#understand" class="btn-primary">🧭 Explore the Hub</a>
+      <a href="#reporting" class="btn-outline">📋 Report a Concern</a>
+      <a href="#support" class="btn-outline">💙 Get Support Now</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat-item">
+        <span class="hero-stat-num">17%</span>
+        <span class="hero-stat-label">of VIC workplace injury claims<br>are mental injuries (2024–25)</span>
+      </div>
+      <div class="hero-stat-item">
+        <span class="hero-stat-num">1 Dec 2025</span>
+        <span class="hero-stat-label">VIC OHS Psychological Health<br>Regulations commenced</span>
+      </div>
+      <div class="hero-stat-item">
+        <span class="hero-stat-num">5</span>
+        <span class="hero-stat-label">Priority hazards with<br>WorkSafe Prevention Plans</span>
+      </div>
+      <div class="hero-stat-item">
+        <span class="hero-stat-num">ANZ</span>
+        <span class="hero-stat-label">Covering all Bupa businesses<br>across Australia & New Zealand</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== ALERT BANNER ===== -->
+<div class="alert-banner">
+  <span class="alert-icon">⚡</span>
+  <div class="alert-text">
+    <strong>New for 2025:</strong> Victoria's <em>Occupational Health & Safety (Psychological Health) Regulations 2025</em> commenced 1 December 2025. All Bupa teams operating in Victoria must now comply. 
+    <span class="alert-link" onclick="document.getElementById('regulatory').scrollIntoView({behavior:'smooth'})">See what's changed and what it means for you →</span>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ===== QUICK ACCESS ===== -->
+<section class="quick-access">
+  <div class="main-content">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px;">
+      <div>
+        <p class="section-eyebrow">Quick Access</p>
+        <h2 class="section-title" style="margin-bottom:0; font-size:22px;">Jump to What You Need</h2>
+      </div>
+    </div>
+    <div class="quick-grid">
+      <a class="quick-card" href="#hazards">
+        <div class="quick-icon" style="background:#EBF5FF;">⚠️</div>
+        <div class="quick-card-title">Identify a Hazard</div>
+      </a>
+      <a class="quick-card" href="#controls">
+        <div class="quick-icon" style="background:#E8F8F0;">🛡️</div>
+        <div class="quick-card-title">Control Measures</div>
+      </a>
+      <a class="quick-card" href="#reporting">
+        <div class="quick-icon" style="background:#FFF5E8;">📋</div>
+        <div class="quick-card-title">Report a Concern</div>
+      </a>
+      <a class="quick-card" href="#support">
+        <div class="quick-icon" style="background:#F5F0FF;">💙</div>
+        <div class="quick-card-title">Get Support</div>
+      </a>
+      <a class="quick-card" href="#resources">
+        <div class="quick-icon" style="background:#FFF0F0;">📁</div>
+        <div class="quick-card-title">Tools & Templates</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== UNDERSTAND ===== -->
+<section id="understand">
+  <div class="main-content">
+    <div class="about-grid">
+      <div class="about-text">
+        <div class="section-eyebrow">What Is Psychosocial Safety?</div>
+        <h2 class="section-title">Understanding the Basics</h2>
+        <p>Psychosocial safety is about protecting the mental health and wellbeing of everyone who works at Bupa — just as we protect physical safety.</p>
+        <p>A <strong>psychosocial hazard</strong> is anything about the way work is designed, managed, or carried out that can cause psychological harm. This can include things like excessive workload, unclear expectations, conflict between colleagues, or exposure to distressing situations — all of which are real risks in healthcare environments.</p>
+        <p>The key point is this: <strong>psychological harm is not a personal weakness</strong>. It is a health and safety issue. When work creates conditions that lead to chronic stress, anxiety, depression, or burnout — we have a legal and ethical duty to act.</p>
+        <p>At Bupa, we believe a psychologically safe workplace is one where people feel respected, supported, and free from harm — and where leaders take action when risks arise. This isn't just compliance. It's core to who we are.</p>
+        <div class="pill-group">
+          <span class="tag">🏥 Healthcare context</span>
+          <span class="tag">🇦🇺 Australia</span>
+          <span class="tag">🇳🇿 New Zealand</span>
+          <span class="tag reg-tag">⚖️ Legal obligation</span>
+        </div>
+      </div>
+      <div>
+        <div class="legal-box">
+          <h4>⚖️ Our Legal Framework — At a Glance</h4>
+          <div class="legal-item">
+            <div class="legal-num">1</div>
+            <div class="legal-item-text">
+              <strong>Victoria — OHS (Psychological Health) Regulations 2025</strong>
+              In force from 1 December 2025. Requires employers to identify, eliminate or reduce psychosocial hazards. The most prescriptive requirements in Australia.
+            </div>
+          </div>
+          <div class="legal-item">
+            <div class="legal-num">2</div>
+            <div class="legal-item-text">
+              <strong>Safe Work Australia — Model WHS Laws</strong>
+              Applied across all Australian states and territories (except VIC). Duty to manage psychosocial risks under the Work Health and Safety Act.
+            </div>
+          </div>
+          <div class="legal-item">
+            <div class="legal-num">3</div>
+            <div class="legal-item-text">
+              <strong>New Zealand — Health & Safety at Work Act 2015</strong>
+              PCBUs must eliminate or minimise risks to workers' health, including psychological health, so far as is reasonably practicable.
+            </div>
+          </div>
+          <div class="legal-item">
+            <div class="legal-num">4</div>
+            <div class="legal-item-text">
+              <strong>Anti-Discrimination & Fair Work</strong>
+              Protections against bullying, harassment, and discrimination under Fair Work Act, state anti-discrimination laws, and NZ Human Rights Act.
+            </div>
+          </div>
+          <div style="margin-top:16px; padding:12px 14px; background:rgba(11,60,110,0.06); border-radius:8px; font-size:12.5px; color:var(--text-dark); line-height:1.6;">
+            <strong>Key principle:</strong> "So far as is reasonably practicable" means you must do what is reasonable — taking into account likelihood of harm, severity, cost of controls, and what you knew or ought to have known.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== HAZARDS ===== -->
+<section id="hazards" class="hazards-section">
+  <div class="main-content">
+    <div class="section-header">
+      <p class="section-eyebrow">Psychosocial Hazards</p>
+      <h2 class="section-title">Recognising What Can Cause Harm</h2>
+      <p class="section-sub">Psychosocial hazards are factors in how work is designed, managed and carried out that can lead to psychological injury. Many are common in healthcare settings. The risk is greater when multiple hazards occur together.</p>
+    </div>
+
+    <div class="hazards-intro">
+      <div class="hazards-intro-icon">💡</div>
+      <div>
+        <h3>How to Use This Section</h3>
+        <p>Use these cards to recognise hazards in your work area. Remember: noticing a hazard isn't about blame — it's about taking action to protect your team. If you recognise a hazard, the next step is to assess the risk and put controls in place. See <strong>Controls</strong> for guidance on what to do next.</p>
+      </div>
+    </div>
+
+    <div class="hazards-grid">
+      <div class="hazard-card" style="--color:#2E9BD6;">
+        <div class="hazard-icon">📊</div>
+        <h4>High Job Demands</h4>
+        <p>Excessive workload, unrealistic deadlines, or work that requires sustained effort without adequate recovery time. Common in aged care, clinical, and customer-facing roles.</p>
+        <span class="hazard-tag">Prevention Plan Required (VIC)</span>
+      </div>
+      <div class="hazard-card" style="--color:#6B3FA0;">
+        <div class="hazard-icon">🎛️</div>
+        <h4>Low Job Control</h4>
+        <p>Limited ability to influence how, when or where work is done. Includes intrusive surveillance, over-monitoring, or lack of input into decision-making that affects your role.</p>
+        <span class="hazard-tag">WorkSafe Priority</span>
+      </div>
+      <div class="hazard-card" style="--color:#00A3A3;">
+        <div class="hazard-icon">🤝</div>
+        <h4>Poor Support</h4>
+        <p>Inadequate practical or emotional support from supervisors, managers or colleagues. Feeling alone in dealing with difficult situations or lacking access to guidance.</p>
+        <span class="hazard-tag">Top 3 Reported (VIC)</span>
+      </div>
+      <div class="hazard-card" style="--color:#E85C5C;">
+        <div class="hazard-icon">😠</div>
+        <h4>Bullying</h4>
+        <p>Repeated and unreasonable behaviour directed at a person or group that creates a risk to health and safety. This includes indirect bullying such as exclusion or undermining.</p>
+        <span class="hazard-tag">Prevention Plan Required (VIC)</span>
+      </div>
+      <div class="hazard-card" style="--color:#F07820;">
+        <div class="hazard-icon">🚫</div>
+        <h4>Sexual Harassment</h4>
+        <p>Unwanted sexual conduct that is offensive, humiliating or intimidating. A legal obligation for employers to prevent and respond to under both Australian and NZ law.</p>
+        <span class="hazard-tag">Prevention Plan Required (VIC)</span>
+      </div>
+      <div class="hazard-card" style="--color:#3AB54A;">
+        <div class="hazard-icon">💢</div>
+        <h4>Aggression or Violence</h4>
+        <p>Threats, verbal abuse, or physical violence from customers, residents, patients or colleagues. Particularly relevant in aged care, health insurance call centres and clinical settings.</p>
+        <span class="hazard-tag">Prevention Plan Required (VIC)</span>
+      </div>
+      <div class="hazard-card" style="--color:#2E9BD6;">
+        <div class="hazard-icon">😰</div>
+        <h4>Traumatic Content or Events</h4>
+        <p>Exposure to distressing events, death, grief, critical incidents, abuse, or graphic material in the course of work. High risk in aged care, health insurance (claims), and clinical roles.</p>
+        <span class="hazard-tag">Prevention Plan Required (VIC)</span>
+      </div>
+      <div class="hazard-card" style="--color:#6B3FA0;">
+        <div class="hazard-icon">⚖️</div>
+        <h4>Poor Organisational Justice</h4>
+        <p>Perceptions of unfair treatment in how decisions are made, policies are applied, or people are treated. Includes inconsistent management, favouritism, or lack of transparency.</p>
+        <span class="hazard-tag">WorkSafe Priority</span>
+      </div>
+      <div class="hazard-card" style="--color:#00A3A3;">
+        <div class="hazard-icon">🔄</div>
+        <h4>Poor Change Management</h4>
+        <p>Change that is frequent, poorly communicated, or handled without adequate consultation. Linked to job insecurity — especially relevant during organisational restructures.</p>
+        <span class="hazard-tag">Model WHS Code</span>
+      </div>
+      <div class="hazard-card" style="--color:#F07820;">
+        <div class="hazard-icon">🌐</div>
+        <h4>Remote or Isolated Work</h4>
+        <p>Working alone, in remote locations, or away from the team — including working from home — in ways that reduce connection, safety and access to support when needed.</p>
+        <span class="hazard-tag">ANZ Relevant</span>
+      </div>
+      <div class="hazard-card" style="--color:#E85C5C;">
+        <div class="hazard-icon">🔔</div>
+        <h4>Role Ambiguity & Conflict</h4>
+        <p>Unclear job responsibilities, conflicting demands, or expectations that are incompatible — leading to chronic uncertainty about what is expected or how to succeed.</p>
+        <span class="hazard-tag">Recognised Hazard</span>
+      </div>
+      <div class="hazard-card" style="--color:#3AB54A;">
+        <div class="hazard-icon">😞</div>
+        <h4>Low Recognition & Reward</h4>
+        <p>Persistent lack of acknowledgement, feedback, or fair reward for effort and contribution — particularly when combined with high demands. Linked to burnout and disengagement.</p>
+        <span class="hazard-tag">Recognised Hazard</span>
+      </div>
+    </div>
+    <div style="margin-top:16px; padding:18px 22px; background:white; border-radius:10px; border:1.5px solid #C5DFF0; font-size:13.5px; color:var(--dark-grey); line-height:1.65;">
+      ⚠️ <strong style="color:var(--bupa-blue)">Cumulative risk:</strong> WorkSafe Victoria's Compliance Code makes clear that risk of harm increases significantly when multiple hazards are present at the same time. Always consider the combination of hazards — not just individual ones.
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== CONTROLS ===== -->
+<section id="controls" class="controls-section">
+  <div class="main-content">
+    <div class="section-header">
+      <p class="section-eyebrow">Risk Controls</p>
+      <h2 class="section-title">Taking Action: The Hierarchy of Controls</h2>
+      <p class="section-sub">When you've identified a psychosocial hazard, the next step is to control it. Victorian regulations require a specific approach — eliminate first, then alter, then use training and information. Training alone is not sufficient as the primary control.</p>
+    </div>
+
+    <div class="hierarchy-visual">
+      <h3>⚙️ Psychosocial Hierarchy of Controls (VIC Regulations 2025)</h3>
+      <div class="hierarchy-steps">
+        <div class="h-step priority-1">
+          <span class="h-step-num">1</span>
+          <span class="h-step-title">Eliminate</span>
+          <span class="h-step-desc">Remove the hazard entirely — redesign the work so the risk no longer exists</span>
+          <span class="h-step-badge">HIGHEST PRIORITY</span>
+        </div>
+        <div class="h-step priority-2">
+          <span class="h-step-num">2</span>
+          <span class="h-step-title">Alter</span>
+          <span class="h-step-desc">Change how work is managed, designed, or organised to reduce the risk</span>
+          <span class="h-step-badge">PREFERRED CONTROL</span>
+        </div>
+        <div class="h-step priority-3">
+          <span class="h-step-num">3</span>
+          <span class="h-step-title">Information & Training</span>
+          <span class="h-step-desc">Provide skills and knowledge — only if alteration is not reasonably practicable</span>
+          <span class="h-step-badge">SUPPLEMENTARY ONLY</span>
+        </div>
+        <div class="h-step">
+          <span class="h-step-num">+</span>
+          <span class="h-step-title">Combination</span>
+          <span class="h-step-desc">Alteration plus training — training must not be the predominant measure</span>
+          <span class="h-step-badge">VIC REQUIREMENT</span>
+        </div>
+      </div>
+      <p style="font-size:12px; color:rgba(255,255,255,0.6); margin-top:16px; font-style:italic;">⚠️ Note: The Victorian approach differs from other jurisdictions — training as a standalone control is only permitted if alteration is not reasonably practicable. This is a stricter standard than other Australian states and New Zealand.</p>
+    </div>
+
+    <div class="controls-grid">
+      <div class="control-block">
+        <h4>✏️ Work Design Controls</h4>
+        <ul class="control-list">
+          <li>Redesign tasks to reduce cognitive or emotional load</li>
+          <li>Ensure workloads are realistic and regularly reviewed</li>
+          <li>Provide meaningful job variety and autonomy where possible</li>
+          <li>Build adequate recovery time into rosters and schedules</li>
+          <li>Clarify role expectations and responsibilities in writing</li>
+          <li>Involve employees in decisions about how work is structured</li>
+        </ul>
+      </div>
+      <div class="control-block">
+        <h4>🤲 Management & Culture Controls</h4>
+        <ul class="control-list">
+          <li>Train leaders in psychologically safe management practices</li>
+          <li>Embed regular, meaningful check-ins into team routines</li>
+          <li>Create a culture where concerns can be raised without fear</li>
+          <li>Respond consistently and fairly to reports of harm</li>
+          <li>Model respectful behaviour at all levels of leadership</li>
+          <li>Recognise and reward contributions fairly and regularly</li>
+        </ul>
+      </div>
+      <div class="control-block">
+        <h4>🏗️ Environmental & Systemic Controls</h4>
+        <ul class="control-list">
+          <li>Ensure adequate staffing to meet safe workload levels</li>
+          <li>Put in place physical safety measures for aggression risk</li>
+          <li>Provide debriefing processes after traumatic events</li>
+          <li>Review and improve rostering, shift patterns and breaks</li>
+          <li>Design safe processes for home and remote workers</li>
+          <li>Establish clear escalation pathways for serious concerns</li>
+        </ul>
+      </div>
+      <div class="control-block">
+        <h4>🔄 Reviewing Controls</h4>
+        <ul class="control-list">
+          <li>Review controls after any relevant incident or complaint</li>
+          <li>Review when a notifiable incident occurs (WorkSafe VIC)</li>
+          <li>Review when controls are no longer working effectively</li>
+          <li>Review after a Health & Safety Representative requests it</li>
+          <li>Consult employees and HSRs at every stage of the review</li>
+          <li>Document all review actions and outcomes</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== ROLES ===== -->
+<section id="roles" class="roles-section">
+  <div class="main-content">
+    <div class="section-header">
+      <p class="section-eyebrow">Roles & Responsibilities</p>
+      <h2 class="section-title">What's Expected at Every Level</h2>
+      <p class="section-sub">Psychosocial safety is a shared responsibility. Here's what Bupa expects from each of us — whether you're a team member, people leader, or senior executive.</p>
+    </div>
+
+    <div class="roles-tabs">
+      <span class="role-tab active" onclick="showRole('all-employees')">All Employees</span>
+      <span class="role-tab" onclick="showRole('people-leaders')">People Leaders</span>
+      <span class="role-tab" onclick="showRole('senior-leaders')">Senior Leaders & Executives</span>
+      <span class="role-tab" onclick="showRole('hr-safety')">HR & Safety Teams</span>
+      <span class="role-tab" onclick="showRole('hsr')">Health & Safety Representatives</span>
+    </div>
+
+    <div class="role-panel" id="panel-all-employees">
+      <h3>👤 All Employees — Your Responsibilities</h3>
+      <p class="role-desc">Every person at Bupa plays a role in maintaining a psychologically safe workplace. This isn't just a leadership obligation — it's part of how we look out for each other every day. You do not need to be an expert. You need to be aware, engaged, and willing to speak up.</p>
+      <div class="role-responsibilities">
+        <div class="resp-col">
+          <h5>You Must</h5>
+          <div class="resp-item"><div class="resp-dot"></div><p>Take reasonable care of your own psychological health and not adversely affect the health of others</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Cooperate with Bupa's policies and procedures for managing psychosocial risks</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Report hazards, incidents, and concerns using the correct channels</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Treat colleagues, customers, and residents with respect and dignity at all times</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Participate in relevant training when required</p></div>
+        </div>
+        <div class="resp-col">
+          <h5>We Encourage You To</h5>
+          <div class="resp-item"><div class="resp-dot"></div><p>Raise concerns early — don't wait until something becomes serious</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Check in on colleagues who seem to be struggling</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Use our EAP and wellbeing services proactively — not just in crisis</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Provide feedback in team surveys and wellbeing pulse checks</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Engage with your HSR or people leader about workplace conditions</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-panel" id="panel-people-leaders" style="display:none;">
+      <h3>👥 People Leaders — Your Responsibilities</h3>
+      <p class="role-desc">People Leaders have the greatest day-to-day influence on psychological safety in their teams. Your actions — and inactions — set the tone. Under the VIC Regulations 2025, and across all ANZ jurisdictions, Bupa's legal obligations are exercised through you. This means you carry specific duties that cannot be delegated away.</p>
+      <div class="role-responsibilities">
+        <div class="resp-col">
+          <h5>Legal Duties</h5>
+          <div class="resp-item"><div class="resp-dot"></div><p>Actively identify psychosocial hazards in your team's work and environment</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Consult with employees and HSRs when assessing and managing risks</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Implement and monitor control measures — and review them when things change</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Respond promptly and appropriately to all reports of psychosocial hazards</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Keep records of hazard identification, risk assessments and control actions</p></div>
+        </div>
+        <div class="resp-col">
+          <h5>Practical Actions</h5>
+          <div class="resp-item"><div class="resp-dot"></div><p>Conduct regular one-on-ones and wellbeing check-ins with direct reports</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Monitor team workload and escalate if it is unsustainable</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Debrief your team after difficult events (e.g. resident passing, aggressive incident)</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Complete Psychosocial Risk Assessment for your team at least annually</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Use Prevention Plan templates for the 5 priority hazards</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-panel" id="panel-senior-leaders" style="display:none;">
+      <h3>🏢 Senior Leaders & Executives — Your Responsibilities</h3>
+      <p class="role-desc">Senior leaders and executives set the conditions for psychological safety through strategic decisions, resource allocation, culture and accountability. Under Australian corporate governance frameworks, senior leaders can be personally liable for systemic WHS failures, including those related to psychosocial hazards.</p>
+      <div class="role-responsibilities">
+        <div class="resp-col">
+          <h5>Strategic Responsibilities</h5>
+          <div class="resp-item"><div class="resp-dot"></div><p>Ensure adequate resources are allocated for psychosocial risk management</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Embed psychosocial safety into business planning and change management</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Review and act on aggregate data from incident reports and pulse surveys</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Hold people leaders accountable for discharging their safety duties</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Champion a speak-up culture through visible leadership behaviour</p></div>
+        </div>
+        <div class="resp-col">
+          <h5>Governance Requirements</h5>
+          <div class="resp-item"><div class="resp-dot"></div><p>Receive and act on quarterly psychosocial safety reporting</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Ensure legal compliance across all ANZ jurisdictions (see Regulatory section)</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Review VIC 6-monthly complaint reporting obligations prior to submission</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Personally model the behaviours expected of the entire organisation</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Engage external expertise for major workplace investigations if needed</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-panel" id="panel-hr-safety" style="display:none;">
+      <h3>🛡️ HR & Safety Teams — Your Responsibilities</h3>
+      <p class="role-desc">HR and Safety professionals are the backbone of Bupa's psychosocial safety infrastructure. You provide expertise, design systems, and support people leaders and employees to fulfil their obligations. You are also a key point of contact for anyone who needs to raise a concern confidentially.</p>
+      <div class="role-responsibilities">
+        <div class="resp-col">
+          <h5>Systems & Process</h5>
+          <div class="resp-item"><div class="resp-dot"></div><p>Design, maintain and review Bupa's psychosocial risk management framework</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Keep all Prevention Plans, risk assessments and templates current</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Coordinate the 6-monthly complaint reporting to WorkSafe Victoria</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Track and report on psychosocial incidents and trends to leadership</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Conduct and oversee workplace investigations into serious complaints</p></div>
+        </div>
+        <div class="resp-col">
+          <h5>Coaching & Advisory</h5>
+          <div class="resp-item"><div class="resp-dot"></div><p>Coach people leaders in recognising hazards and implementing controls</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Provide guidance on reasonable adjustments and return-to-work plans</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Facilitate psychosocial risk assessments with teams when required</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Liaise with EAP providers and coordinate access to specialist support</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Stay current with regulatory changes in all ANZ jurisdictions</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-panel" id="panel-hsr" style="display:none;">
+      <h3>🗣️ Health & Safety Representatives — Your Responsibilities</h3>
+      <p class="role-desc">HSRs play a vital role in the psychosocial safety framework. You represent your workgroup's health and safety interests and have specific legal powers under the OHS Act. Under the VIC Regulations 2025, consultation with HSRs is an explicit requirement when managing psychosocial risks.</p>
+      <div class="role-responsibilities">
+        <div class="resp-col">
+          <h5>Legal Powers & Functions</h5>
+          <div class="resp-item"><div class="resp-dot"></div><p>Represent your designated workgroup on psychosocial health and safety matters</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Inspect the workplace and investigate complaints about psychosocial risks</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Request a review of risk controls when you believe they are inadequate</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Issue a Provisional Improvement Notice (PIN) for serious uncontrolled risks</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Direct unsafe work to cease in circumstances of serious and imminent risk</p></div>
+        </div>
+        <div class="resp-col">
+          <h5>What Bupa Will Provide</h5>
+          <div class="resp-item"><div class="resp-dot"></div><p>Access to this Hub and all relevant resources and templates</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Paid time to attend HSR training (5-day accredited course)</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Regular consultation on psychosocial risk assessments and controls</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Direct access to the Safety team for support and escalation</p></div>
+          <div class="resp-item"><div class="resp-dot"></div><p>Protection from adverse action for performing your HSR functions</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== PREVENTION PLANS ===== -->
+<section id="prevention-plans">
+  <div class="main-content">
+    <div class="section-header">
+      <p class="section-eyebrow">Prevention Plans</p>
+      <h2 class="section-title">Planning to Prevent Harm</h2>
+      <p class="section-sub">WorkSafe Victoria has published Prevention Plan templates for five priority hazards. While not legally mandated, using these templates is strongly encouraged and demonstrates compliance. All Bupa teams in Australia and NZ should maintain documented prevention plans for relevant hazards.</p>
+    </div>
+
+    <div class="plan-highlight-box">
+      <div class="icon">📋</div>
+      <div>
+        <h4>What is a Prevention Plan?</h4>
+        <p>A Prevention Plan is a structured document that records: the hazard you've identified, who is at risk and why, what control measures you're putting in place, who is responsible, and how you'll review whether the controls are working. Think of it as your team's action plan for a specific psychosocial risk. It demonstrates that Bupa has taken a systematic approach — which is critical for regulatory compliance and WorkSafe inspections.</p>
+      </div>
+    </div>
+
+    <div class="plans-grid">
+      <div class="plan-card">
+        <span class="plan-card-icon">😠</span>
+        <h5>Workplace Bullying</h5>
+        <p>Repeated, unreasonable behaviour that creates a risk to health</p>
+        <span class="template-btn">📥 Download Template</span>
+      </div>
+      <div class="plan-card">
+        <span class="plan-card-icon">🚫</span>
+        <h5>Sexual Harassment</h5>
+        <p>Unwanted conduct of a sexual nature that causes offence or harm</p>
+        <span class="template-btn">📥 Download Template</span>
+      </div>
+      <div class="plan-card">
+        <span class="plan-card-icon">💢</span>
+        <h5>Aggression & Violence</h5>
+        <p>Threats, verbal or physical violence from any source</p>
+        <span class="template-btn">📥 Download Template</span>
+      </div>
+      <div class="plan-card">
+        <span class="plan-card-icon">😰</span>
+        <h5>Traumatic Events</h5>
+        <p>Exposure to distressing events or content in the course of work</p>
+        <span class="template-btn">📥 Download Template</span>
+      </div>
+      <div class="plan-card">
+        <span class="plan-card-icon">📊</span>
+        <h5>High Job Demands</h5>
+        <p>Excessive workload, pressure or emotional demands at work</p>
+        <span class="template-btn">📥 Download Template</span>
+      </div>
+    </div>
+
+    <div style="margin-top:24px; padding:22px 28px; background:var(--light-grey); border-radius:var(--radius); font-size:13.5px; color:var(--dark-grey); line-height:1.7;">
+      <strong style="color:var(--bupa-blue);">📌 For People Leaders:</strong> Your Prevention Plans should be completed in consultation with your team and HSR (if applicable), reviewed at least annually, and stored accessibly for WorkSafe inspection. Contact your HR Business Partner or Safety team to access Bupa's internal templates and guidance for completing these plans.
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== REPORTING ===== -->
+<section id="reporting" class="reporting-section">
+  <div class="main-content">
+    <div class="section-header">
+      <p class="section-eyebrow">Reporting & Escalation</p>
+      <h2 class="section-title">How to Report a Concern</h2>
+      <p class="section-sub">Reporting is the foundation of our safety system. The sooner concerns are raised, the sooner we can act. Bupa has zero tolerance for victimisation of anyone who raises a concern in good faith.</p>
+    </div>
+
+    <div class="report-flow">
+      <div class="report-step">
+        <div class="report-step-circle">👀</div>
+        <h5>1. Identify</h5>
+        <p>Recognise that a psychosocial hazard or incident has occurred or is occurring</p>
+      </div>
+      <div class="report-step">
+        <div class="report-step-circle">🗣️</div>
+        <h5>2. Speak Up</h5>
+        <p>Talk to your People Leader, HR Business Partner, or HSR — or use the anonymous reporting option</p>
+      </div>
+      <div class="report-step">
+        <div class="report-step-circle">📋</div>
+        <h5>3. Report Formally</h5>
+        <p>Log the concern in Bupa's incident reporting system (link below)</p>
+      </div>
+      <div class="report-step">
+        <div class="report-step-circle">🔍</div>
+        <h5>4. Investigation</h5>
+        <p>HR and Safety will review your report and determine the appropriate response</p>
+      </div>
+      <div class="report-step">
+        <div class="report-step-circle">🛡️</div>
+        <h5>5. Action & Closure</h5>
+        <p>Controls are put in place, outcomes communicated, and follow-up support offered</p>
+      </div>
+    </div>
+
+    <div class="reporting-grid">
+      <div class="report-box">
+        <h4>📨 How to Report</h4>
+        <p><strong style="color:var(--bupa-blue);">Primary Channel — Incident Reporting System:</strong> Log all psychosocial incidents, near-misses and hazards via Bupa's online incident reporting system (SafetyHub / your site system). This creates a formal record that protects both you and Bupa.</p>
+        <p><strong style="color:var(--bupa-blue);">Alternative Channels:</strong></p>
+        <p>🔹 Speak directly to your People Leader or HR Business Partner<br>
+           🔹 Contact your Health & Safety Representative<br>
+           🔹 Email the Safety team: safety@bupa.com.au<br>
+           🔹 Anonymous reporting: [Bupa Speak Up / Ethics Line]<br>
+           🔹 External: WorkSafe VIC (13 23 60) | SafeWork NSW | WorkSafe NZ</p>
+        <div class="report-callout">⚠️ <strong>You cannot be disadvantaged</strong> for raising a concern in good faith. Victimisation of anyone who reports a psychosocial concern is a serious disciplinary matter and may constitute a criminal offence under WHS laws.</div>
+      </div>
+      <div class="report-box">
+        <h4>📊 Victorian Reporting Requirements (Employers)</h4>
+        <p>Under the VIC OHS (Psychological Health) Regulations 2025, Bupa must report certain psychosocial complaints to WorkSafe Victoria every <strong>6 months</strong> for the following hazard types:</p>
+        <p>🔹 Bullying<br>
+           🔹 Sexual harassment<br>
+           🔹 Aggression or violence</p>
+        <p>Reporting must include: type of hazard, gender of persons involved, and the nature of the workplace relationship between those involved. <em>(Note: This obligation applies to Bupa as employer — it is a separate obligation from individual incident reporting.)</em></p>
+        <div class="report-callout">📋 <strong>Action required for People Leaders and HR:</strong> Ensure all relevant complaints in these three categories are recorded accurately and in a way that supports the 6-monthly reporting. Contact the Safety team to confirm your site's obligations and reporting process.</div>
+        <div style="margin-top:14px; padding:12px 14px; background:var(--bupa-pale-blue); border-radius:8px; font-size:13px; color:var(--bupa-blue); font-weight:600;">
+          Notifiable incidents: Serious psychosocial incidents (e.g. serious injury) must be reported to the relevant regulator immediately under WHS legislation.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== SUPPORT ===== -->
+<section id="support" class="support-section">
+  <div class="main-content">
+    <div class="section-header">
+      <p class="section-eyebrow">Support Services</p>
+      <h2 class="section-title">Help Is Always Available</h2>
+      <p class="section-sub">Whether you're experiencing difficulty yourself or you're concerned about someone else — Bupa has support available. You don't need to wait until things are serious. Reaching out early makes a difference.</p>
+    </div>
+
+    <div class="support-grid">
+      <div class="support-card support-blue">
+        <h4>🫂 Employee Assistance Programme (EAP)</h4>
+        <p>Free, confidential counselling and support for Bupa employees and their immediate family members. Available 24 hours a day, 7 days a week. Services include counselling, financial advice, legal support, and career coaching.</p>
+        <div class="support-contact">
+          Bupa EAP — Confidential & Free
+          <span>📞 1800 XXX XXX</span>
+        </div>
+      </div>
+      <div class="support-card support-teal">
+        <h4>💬 Peer Support Program</h4>
+        <p>Bupa's trained Peer Supporters are colleagues who have volunteered to be a first point of contact for emotional support. They are not counsellors — but they will listen, provide information about available support, and help you find the right next step.</p>
+        <div class="support-contact">
+          Find your Peer Supporter
+          <span>🔗 Bupa Intranet Directory</span>
+        </div>
+      </div>
+      <div class="support-card support-purple">
+        <h4>🩺 Occupational Health & Wellbeing</h4>
+        <p>For more complex or ongoing health concerns, Bupa's Occupational Health team can support with workplace assessments, return-to-work planning, and referrals to specialists. Available for employees experiencing psychological injury or significant stress.</p>
+        <div class="support-contact">
+          OH&W Referral — via HR Business Partner
+          <span>📧 ohw@bupa.com.au</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="support-grid" style="margin-top:16px; grid-template-columns: 1fr 1fr 1fr;">
+      <div style="background:white; border-radius:var(--radius); padding:22px 20px; box-shadow:0 2px 10px rgba(0,0,0,0.06); border-top:4px solid var(--bupa-green);">
+        <h4 style="font-family:'Nunito',sans-serif; font-weight:800; font-size:14px; color:var(--bupa-blue); margin-bottom:8px;">🌿 Wellbeing Hub Resources</h4>
+        <p style="font-size:13px; color:var(--dark-grey); line-height:1.6; margin-bottom:14px;">Access Bupa's Wellbeing Hub on the intranet for self-guided tools including mindfulness, sleep resources, financial wellbeing guides, and more.</p>
+        <span style="font-size:12px; font-weight:700; color:var(--bupa-light-blue);">→ Visit Wellbeing Hub</span>
+      </div>
+      <div style="background:white; border-radius:var(--radius); padding:22px 20px; box-shadow:0 2px 10px rgba(0,0,0,0.06); border-top:4px solid var(--bupa-orange);">
+        <h4 style="font-family:'Nunito',sans-serif; font-weight:800; font-size:14px; color:var(--bupa-blue); margin-bottom:8px;">📖 Mental Health First Aid</h4>
+        <p style="font-size:13px; color:var(--dark-grey); line-height:1.6; margin-bottom:14px;">Bupa has trained Mental Health First Aiders (MHFAs) at many sites. MHFAs can provide initial support and guidance to someone experiencing a mental health challenge.</p>
+        <span style="font-size:12px; font-weight:700; color:var(--bupa-light-blue);">→ Find Your MHFA</span>
+      </div>
+      <div style="background:white; border-radius:var(--radius); padding:22px 20px; box-shadow:0 2px 10px rgba(0,0,0,0.06); border-top:4px solid var(--bupa-purple);">
+        <h4 style="font-family:'Nunito',sans-serif; font-weight:800; font-size:14px; color:var(--bupa-blue); margin-bottom:8px;">🔍 Critical Incident Support</h4>
+        <p style="font-size:13px; color:var(--dark-grey); line-height:1.6; margin-bottom:14px;">After a traumatic workplace event, your People Leader can arrange critical incident debriefing through the EAP. Don't wait — debrief support is most effective when provided promptly.</p>
+        <span style="font-size:12px; font-weight:700; color:var(--bupa-light-blue);">→ Request Debriefing</span>
+      </div>
+    </div>
+
+    <div class="crisis-strip" style="margin-top:24px;">
+      <div class="crisis-icon">🆘</div>
+      <div>
+        <h5>In Crisis? Get Help Now</h5>
+        <p>If you or someone else is in immediate danger, call 000 (AU) or 111 (NZ). For urgent mental health support, use one of the crisis lines below.</p>
+      </div>
+      <div class="crisis-numbers">
+        <div class="crisis-num">
+          <span class="num">Lifeline</span>
+          <span class="label">13 11 14 (AU)</span>
+        </div>
+        <div class="crisis-num">
+          <span class="num">Beyond Blue</span>
+          <span class="label">1300 22 4636 (AU)</span>
+        </div>
+        <div class="crisis-num">
+          <span class="num">1737</span>
+          <span class="label">Need to Talk (NZ)</span>
+        </div>
+        <div class="crisis-num">
+          <span class="num">Lifeline NZ</span>
+          <span class="label">0800 543 354</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== RESOURCES ===== -->
+<section id="resources" class="resources-section">
+  <div class="main-content">
+    <div class="section-header">
+      <p class="section-eyebrow">Tools, Templates & Resources</p>
+      <h2 class="section-title">Everything in One Place</h2>
+      <p class="section-sub">Download templates, guides and toolkits to support your team's psychosocial safety work. All resources are aligned with current regulatory requirements for ANZ.</p>
+    </div>
+
+    <div class="resources-grid">
+      <a class="resource-card" style="--accent:#2E9BD6;">
+        <div class="resource-card-top"></div>
+        <div class="resource-card-body">
+          <div class="resource-type">📋 Template</div>
+          <h5>Psychosocial Risk Assessment — Team Worksheet</h5>
+          <p>A step-by-step template for identifying and assessing psychosocial hazards with your team. Suitable for all ANZ workplaces.</p>
+          <div class="resource-action">📥 Download (Word)</div>
+        </div>
+      </a>
+      <a class="resource-card" style="--accent:#6B3FA0;">
+        <div class="resource-card-top"></div>
+        <div class="resource-card-body">
+          <div class="resource-type">📋 Template</div>
+          <h5>Prevention Plan Templates (x5 Priority Hazards)</h5>
+          <p>Based on WorkSafe VIC templates. Complete one for each priority hazard applicable to your team.</p>
+          <div class="resource-action">📥 Download Pack (ZIP)</div>
+        </div>
+      </a>
+      <a class="resource-card" style="--accent:#3AB54A;">
+        <div class="resource-card-top"></div>
+        <div class="resource-card-body">
+          <div class="resource-type">📖 Guide</div>
+          <h5>Psychosocial Safety — People Leader Handbook</h5>
+          <p>A comprehensive guide for People Leaders covering their legal duties, practical steps, and how to have difficult conversations.</p>
+          <div class="resource-action">📥 Download (PDF)</div>
+        </div>
+      </a>
+      <a class="resource-card" style="--accent:#F07820;">
+        <div class="resource-card-top"></div>
+        <div class="resource-card-body">
+          <div class="resource-type">💬 Conversation Guide</div>
+          <h5>How to Have a Check-In Conversation</h5>
+          <p>Practical conversation starters and frameworks for leaders checking in on team member wellbeing — especially after difficult events.</p>
+          <div class="resource-action">📥 Download (PDF)</div>
+        </div>
+      </a>
+      <a class="resource-card" style="--accent:#E85C5C;">
+        <div class="resource-card-top"></div>
+        <div class="resource-card-body">
+          <div class="resource-type">🎯 Toolkit</div>
+          <h5>Post-Incident Debrief Toolkit</h5>
+          <p>How to run an effective debrief after a traumatic or distressing workplace event. Includes facilitation guide and participant resources.</p>
+          <div class="resource-action">📥 Download (PDF)</div>
+        </div>
+      </a>
+      <a class="resource-card" style="--accent:#00A3A3;">
+        <div class="resource-card-top"></div>
+        <div class="resource-card-body">
+          <div class="resource-type">📊 Survey Tool</div>
+          <h5>Team Psychosocial Safety Survey (Short Form)</h5>
+          <p>A validated 10-item survey to gauge the psychosocial safety climate in your team. Anonymised results feed into the wellbeing dashboard.</p>
+          <div class="resource-action">🔗 Launch Survey</div>
+        </div>
+      </a>
+      <a class="resource-card" style="--accent:#2E9BD6;">
+        <div class="resource-card-top"></div>
+        <div class="resource-card-body">
+          <div class="resource-type">⚖️ Regulatory Reference</div>
+          <h5>VIC OHS (Psychological Health) Regulations 2025 — Summary</h5>
+          <p>Plain-language summary of what the regulations require, who they apply to, and what has changed from previous obligations.</p>
+          <div class="resource-action">📥 Download (PDF)</div>
+        </div>
+      </a>
+      <a class="resource-card" style="--accent:#6B3FA0;">
+        <div class="resource-card-top"></div>
+        <div class="resource-card-body">
+          <div class="resource-type">🗣️ Facilitation Guide</div>
+          <h5>Team Conversation Facilitation Guide — Psychosocial Safety</h5>
+          <p>Step-by-step guide for facilitating a team discussion about psychosocial hazards, controls, and speaking up culture.</p>
+          <div class="resource-action">📥 Download (PDF)</div>
+        </div>
+      </a>
+    </div>
+
+    <div style="margin-top:16px; background:white; border-radius:var(--radius); padding:24px 28px; box-shadow:0 2px 10px rgba(0,0,0,0.06); display:flex; gap:16px; align-items:center;">
+      <span style="font-size:28px;">🔗</span>
+      <div>
+        <strong style="color:var(--bupa-blue); font-family:'Nunito',sans-serif; font-size:14px; display:block; margin-bottom:4px;">External Resources</strong>
+        <p style="font-size:13px; color:var(--dark-grey); line-height:1.6;">
+          <a style="color:var(--bupa-mid-blue); margin-right:16px; font-weight:600;">WorkSafe Victoria — Psychological Health Hub</a>
+          <a style="color:var(--bupa-mid-blue); margin-right:16px; font-weight:600;">Safe Work Australia — Psychosocial Hazards</a>
+          <a style="color:var(--bupa-mid-blue); margin-right:16px; font-weight:600;">WorkSafe New Zealand — Mental Health at Work</a>
+          <a style="color:var(--bupa-mid-blue); font-weight:600;">Black Dog Institute — Workplace Resources</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== WELLBEING PULSE ===== -->
+<section id="wellbeing" class="wellbeing-section">
+  <div class="main-content">
+    <div class="section-header">
+      <p class="section-eyebrow">Wellbeing Pulse</p>
+      <h2 class="section-title">How Are We Tracking?</h2>
+      <p class="section-sub">Bupa monitors psychosocial safety across four key dimensions. Pulse check results feed into our leadership reporting and drive targeted action. All data is aggregated and de-identified.</p>
+    </div>
+
+    <div class="wellbeing-card-main">
+      <div>
+        <h3>Take the Wellbeing Pulse Check</h3>
+        <p>Our confidential, 10-question wellbeing pulse check takes less than 3 minutes. Your responses help us understand where risks exist and what support is needed across Bupa. Results are never individually identifiable and are used only to improve our workplaces.</p>
+        <button class="pulse-btn">✏️ Take the Pulse Check Now</button>
+      </div>
+      <div class="wellbeing-score-visual">
+        <div class="score-ring">
+          <div class="score-inner">
+            <span class="score-num">72</span>
+            <span class="score-label">Bupa ANZ Score</span>
+          </div>
+        </div>
+        <div class="score-caption">Psychosocial Safety Index<br>(illustrative — updated quarterly)</div>
+      </div>
+    </div>
+
+    <div class="dimensions-grid">
+      <div class="dimension-card" style="--color:#2E9BD6; --pct:78%;">
+        <h5>🫂 Psychological Safety Culture</h5>
+        <p>Do people feel safe to speak up and raise concerns without fear?</p>
+        <div class="dim-progress"><div class="dim-bar"></div></div>
+      </div>
+      <div class="dimension-card" style="--color:#3AB54A; --pct:65%;">
+        <h5>📊 Workload & Demands</h5>
+        <p>Are workloads sustainable and are demands managed effectively?</p>
+        <div class="dim-progress"><div class="dim-bar"></div></div>
+      </div>
+      <div class="dimension-card" style="--color:#6B3FA0; --pct:81%;">
+        <h5>🤝 Support & Connection</h5>
+        <p>Do people feel supported by their leaders and connected to their team?</p>
+        <div class="dim-progress"><div class="dim-bar"></div></div>
+      </div>
+      <div class="dimension-card" style="--color:#00A3A3; --pct:69%;">
+        <h5>⚖️ Fairness & Recognition</h5>
+        <p>Are people treated fairly and recognised for their contributions?</p>
+        <div class="dim-progress"><div class="dim-bar"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== TRAINING ===== -->
+<section id="training" class="training-section">
+  <div class="main-content">
+    <div class="section-header">
+      <p class="section-eyebrow">Learning & Development</p>
+      <h2 class="section-title">Build Your Capability</h2>
+      <p class="section-sub">Bupa provides targeted training and learning resources to help every level of the organisation manage psychosocial safety effectively. Remember: training is a <em>supplementary</em> control — it supports, but does not replace, systemic risk management.</p>
+    </div>
+
+    <div class="training-grid">
+      <div class="training-card">
+        <div class="training-header" style="--bg:linear-gradient(135deg, #0B3C6E, #1A5C9A);">
+          <div class="training-icon-wrap">🎓</div>
+          <div class="training-header-text">
+            <h4>Psychosocial Safety Essentials</h4>
+            <span class="audience">All Employees</span>
+          </div>
+        </div>
+        <div class="training-body">
+          <p>An introduction to psychosocial safety at Bupa — what it means, why it matters, common hazards in our workplaces, and how to raise concerns. Satisfies VIC regulatory information requirements.</p>
+          <div class="training-meta">
+            <div class="training-meta-item">⏱️ <strong>30 mins</strong></div>
+            <div class="training-meta-item">💻 <strong>Online (Workday)</strong></div>
+            <div class="training-meta-item">🔄 <strong>Annual</strong></div>
+          </div>
+          <button class="training-btn">Launch in Workday →</button>
+        </div>
+      </div>
+
+      <div class="training-card">
+        <div class="training-header" style="--bg:linear-gradient(135deg, #1A5C9A, #2E9BD6);">
+          <div class="training-icon-wrap">👥</div>
+          <div class="training-header-text">
+            <h4>Leading for Psychological Safety</h4>
+            <span class="audience">People Leaders</span>
+          </div>
+        </div>
+        <div class="training-body">
+          <p>Covers People Leader legal duties, how to identify and assess psychosocial hazards, implement controls, consult effectively, use Prevention Plan templates, and respond to disclosures. Includes practical scenarios from Bupa's operating environments.</p>
+          <div class="training-meta">
+            <div class="training-meta-item">⏱️ <strong>3 hours</strong></div>
+            <div class="training-meta-item">🏫 <strong>Blended</strong></div>
+            <div class="training-meta-item">🔄 <strong>Biennial</strong></div>
+          </div>
+          <button class="training-btn">Enrol in Workday →</button>
+        </div>
+      </div>
+
+      <div class="training-card">
+        <div class="training-header" style="--bg:linear-gradient(135deg, #00A3A3, #3AB54A);">
+          <div class="training-icon-wrap">🛡️</div>
+          <div class="training-header-text">
+            <h4>Preventing & Responding to Aggression</h4>
+            <span class="audience">Aged Care, Clinical & Call Centre Teams</span>
+          </div>
+        </div>
+        <div class="training-body">
+          <p>Specialist training for teams with elevated risk of aggression or violence — including verbal aggression from customers, residents and patients. Covers prevention, de-escalation, personal safety, reporting, and post-incident support.</p>
+          <div class="training-meta">
+            <div class="training-meta-item">⏱️ <strong>4 hours</strong></div>
+            <div class="training-meta-item">🏫 <strong>Face to Face</strong></div>
+            <div class="training-meta-item">🔄 <strong>Annual</strong></div>
+          </div>
+          <button class="training-btn">Enrol via Your Leader →</button>
+        </div>
+      </div>
+
+      <div class="training-card">
+        <div class="training-header" style="--bg:linear-gradient(135deg, #6B3FA0, #9B6FD0);">
+          <div class="training-icon-wrap">💙</div>
+          <div class="training-header-text">
+            <h4>Mental Health First Aid (Accredited)</h4>
+            <span class="audience">Nominated MHFAs</span>
+          </div>
+        </div>
+        <div class="training-body">
+          <p>Accredited 14-hour Mental Health First Aid training for Bupa's nominated MHFAs. Participants learn to recognise signs of mental illness, provide initial support, and connect colleagues with appropriate professional help.</p>
+          <div class="training-meta">
+            <div class="training-meta-item">⏱️ <strong>14 hours</strong></div>
+            <div class="training-meta-item">🏫 <strong>Face to Face</strong></div>
+            <div class="training-meta-item">🔄 <strong>3-yearly</strong></div>
+          </div>
+          <button class="training-btn">Nominate via HR →</button>
+        </div>
+      </div>
+
+      <div class="training-card">
+        <div class="training-header" style="--bg:linear-gradient(135deg, #F07820, #F0A850);">
+          <div class="training-icon-wrap">⚖️</div>
+          <div class="training-header-text">
+            <h4>Respectful Workplace — Preventing Harassment & Discrimination</h4>
+            <span class="audience">All Employees</span>
+          </div>
+        </div>
+        <div class="training-body">
+          <p>Covers what constitutes bullying, harassment, and sexual harassment, Bupa's obligations and policies, bystander responsibilities, how to respond if you witness or experience inappropriate behaviour, and reporting pathways.</p>
+          <div class="training-meta">
+            <div class="training-meta-item">⏱️ <strong>45 mins</strong></div>
+            <div class="training-meta-item">💻 <strong>Online (Workday)</strong></div>
+            <div class="training-meta-item">🔄 <strong>Annual</strong></div>
+          </div>
+          <button class="training-btn">Launch in Workday →</button>
+        </div>
+      </div>
+
+      <div class="training-card">
+        <div class="training-header" style="--bg:linear-gradient(135deg, #0B3C6E, #00A3A3);">
+          <div class="training-icon-wrap">🗣️</div>
+          <div class="training-header-text">
+            <h4>HSR Accredited OHS Training</h4>
+            <span class="audience">Health & Safety Representatives</span>
+          </div>
+        </div>
+        <div class="training-body">
+          <p>Bupa covers the cost of the accredited 5-day HSR training course for all elected HSRs. Covers legal powers and functions, hazard identification, risk management, representation, and consultation — including psychosocial hazards.</p>
+          <div class="training-meta">
+            <div class="training-meta-item">⏱️ <strong>5 days</strong></div>
+            <div class="training-meta-item">🏫 <strong>External Provider</strong></div>
+            <div class="training-meta-item">🔄 <strong>On Election</strong></div>
+          </div>
+          <button class="training-btn">Contact Safety Team →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== REGULATORY ===== -->
+<section id="regulatory" class="regulatory-section">
+  <div class="main-content">
+    <div class="section-header">
+      <p class="section-eyebrow">Regulatory Framework</p>
+      <h2 class="section-title">Our Legal Obligations Across ANZ</h2>
+      <p class="section-sub">Bupa operates across multiple jurisdictions, each with its own framework for managing psychosocial risks. This section provides an overview of key obligations to help leaders and safety professionals understand what's required where.</p>
+    </div>
+
+    <div class="reg-card-main">
+      <div class="reg-icon">⚖️</div>
+      <div>
+        <h3>Key Regulatory Landscape — Bupa ANZ</h3>
+        <p>Bupa operates aged care, health insurance, optical, dental and health services across Australia and New Zealand. Each jurisdiction imposes obligations on us as an employer (PCBU) to manage psychosocial risks. Victoria's 2025 Regulations represent the most prescriptive requirements to date in Australia — but all jurisdictions require action.</p>
+        <p>Non-compliance can result in improvement notices, prohibition notices, enforceable undertakings, significant financial penalties, and in serious cases, criminal prosecution. Courts have imposed penalties exceeding $900,000 for serious WHS failures involving psychological harm.</p>
+        <div class="reg-links">
+          <a class="reg-link" href="https://www.worksafe.vic.gov.au/occupational-health-and-safety-psychological-health-regulations" target="_blank">🔗 WorkSafe Victoria — Psychological Health</a>
+          <a class="reg-link" href="https://www.safeworkaustralia.gov.au/topic/psychosocial-hazards" target="_blank">🔗 Safe Work Australia</a>
+          <a class="reg-link" href="https://www.worksafe.govt.nz/topic-and-industry/work-related-health/stress-and-mental-health/" target="_blank">🔗 WorkSafe New Zealand</a>
+          <a class="reg-link" href="https://www.legislation.vic.gov.au/in-force/statutory-rules/occupational-health-and-safety-psychological-health-regulations-2025" target="_blank">🔗 VIC Regulations (Full Text)</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="jurisdiction-grid">
+      <div class="jurisdiction-card">
+        <h4>🇦🇺 Victoria — OHS Act & 2025 Regulations</h4>
+        <p class="jurisdiction-subtitle">Occupational Health and Safety (Psychological Health) Regulations 2025 — commenced 1 December 2025</p>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Identify psychosocial hazards</strong> so far as is reasonably practicable — and do so proactively, not just in response to incidents</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Eliminate or reduce risks</strong> using the prescribed hierarchy: eliminate first, then alter, then information/training (not as primary measure)</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Review controls</strong> when triggered — after incidents, when controls fail, after notifiable incidents, or when requested by an HSR</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Consult with employees and HSRs</strong> at each stage — this is an explicit requirement under the regulations</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>6-monthly reporting to WorkSafe</strong> for complaints about bullying, sexual harassment, and aggression or violence (Bupa as employer obligation)</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Compliance Code</strong> — complying with WorkSafe's Compliance Code provides a legal safe harbour. Non-compliance does not create a breach, but failure to follow it may be used as evidence of what employers "ought reasonably to know"</p>
+        </div>
+      </div>
+
+      <div class="jurisdiction-card">
+        <h4>🇦🇺 All Australian States & Territories (incl. NSW, QLD, WA, SA, TAS, ACT, NT)</h4>
+        <p class="jurisdiction-subtitle">Work Health and Safety Act (Model Laws) — Psychosocial Hazards Regulations per jurisdiction</p>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Duty to eliminate or minimise</strong> psychosocial risks so far as reasonably practicable — applies to all PCBUs</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Safe Work Australia's Model Code of Practice</strong>: Managing psychosocial hazards at work (2022) applies or is directly relevant across all WHS jurisdictions</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Anti-discrimination & sexual harassment</strong> obligations under the Sex Discrimination Act 1984 (Cth) and state equivalents — positive duty to prevent sexual harassment</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>QLD-specific:</strong> Prevention plans for psychosocial hazards are mandatory under the Work Health and Safety (Psychosocial Risks) Amendment Regulation 2022</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Workers' compensation</strong>: psychological injury claims must be managed under each state's scheme with appropriate return-to-work support</p>
+        </div>
+      </div>
+
+      <div class="jurisdiction-card">
+        <h4>🇳🇿 New Zealand — HSWA 2015</h4>
+        <p class="jurisdiction-subtitle">Health and Safety at Work Act 2015 — with supporting regulations and approved codes of practice</p>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>PCBUs must eliminate or minimise</strong> risks to workers' health (including psychological health) so far as is reasonably practicable</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Work design</strong>: employers must manage risks arising from work design, work systems, and workplace relationships</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>WorkSafe NZ's Good Practice Guidelines</strong> on stress, fatigue, and psychological health should be used to inform risk management approach</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Employment Relations Act 2000</strong>: employers must maintain trust and confidence, and meet good faith obligations — relevant for how psychosocial issues are managed</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Human Rights Act 1993</strong>: prohibits harassment and discrimination including in the workplace</p>
+        </div>
+      </div>
+
+      <div class="jurisdiction-card">
+        <h4>🔁 Cross-Jurisdictional Obligations</h4>
+        <p class="jurisdiction-subtitle">Obligations that apply to Bupa regardless of jurisdiction</p>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Positive duty to prevent sexual harassment</strong> under amended Sex Discrimination Act 1984 (Cth) — requires proactive, systemic action, not just reactive responses</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Right to disconnect</strong> — Fair Work Act amendments (effective 26 Aug 2024 for Bupa as a non-small business) create obligations around contact outside ordinary hours</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Duty of care for remote and isolated workers</strong> — specific obligations for workers operating away from a centralised workplace</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Corporate governance</strong> — officers (executives, directors) have a due diligence duty to keep up to date with WHS matters and ensure Bupa meets its obligations</p>
+        </div>
+        <div class="reg-obligation">
+          <div class="reg-obligation-dot"></div>
+          <p><strong>Documentation</strong> — across all jurisdictions, documented risk assessments, controls and reviews are essential to demonstrate compliance in any investigation or prosecution</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="compliance-checklist">
+      <h4>✅ Bupa ANZ Compliance Checklist — At a Glance</h4>
+      <div class="checklist-grid">
+        <div class="checklist-item">
+          <span class="check">✓</span>
+          <p>Psychosocial risk assessments completed for all teams</p>
+        </div>
+        <div class="checklist-item">
+          <span class="check">✓</span>
+          <p>Prevention Plans in place for 5 priority hazards (VIC)</p>
+        </div>
+        <div class="checklist-item">
+          <span class="check">✓</span>
+          <p>Control measures implemented and documented</p>
+        </div>
+        <div class="checklist-item">
+          <span class="check">✓</span>
+          <p>HSR consultation embedded in risk management process</p>
+        </div>
+        <div class="checklist-item">
+          <span class="check">✓</span>
+          <p>6-monthly complaint reporting process in place (VIC)</p>
+        </div>
+        <div class="checklist-item">
+          <span class="check">✓</span>
+          <p>Incident reporting system captures psychosocial incidents</p>
+        </div>
+        <div class="checklist-item">
+          <span class="check">✓</span>
+          <p>All employees have completed mandatory training</p>
+        </div>
+        <div class="checklist-item">
+          <span class="check">✓</span>
+          <p>People Leaders trained in psychosocial risk management</p>
+        </div>
+        <div class="checklist-item">
+          <span class="check">✓</span>
+          <p>Review triggers identified and processes in place</p>
+        </div>
+        <div class="checklist-item">
+          <span class="check">✓</span>
+          <p>EAP and support services communicated to all employees</p>
+        </div>
+        <div class="checklist-item">
+          <span class="check">✓</span>
+          <p>Sexual harassment positive duty actions documented</p>
+        </div>
+        <div class="checklist-item">
+          <span class="check">✓</span>
+          <p>Right to disconnect policy communicated and enacted</p>
+        </div>
+      </div>
+      <div style="margin-top:16px; font-size:13px; color:var(--dark-grey);">Contact your HR Business Partner or Safety team to request a compliance review or gap analysis for your business unit.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="hub-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-col">
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+          <div class="bupa-logo-box" style="width:38px; height:38px; font-size:14px;">bupa</div>
+          <span style="font-family:'Nunito',sans-serif; font-weight:800; font-size:15px; color:white;">Psychosocial Safety Hub</span>
+        </div>
+        <p>This Hub is maintained by the Bupa ANZ People Safety & Wellbeing team and is updated to reflect current regulatory requirements and best practice. Content applies to all Bupa ANZ businesses and functional teams.</p>
+        <p style="margin-top:10px; color:rgba(255,255,255,0.5); font-size:12px;">Last reviewed: February 2026 | Next review: August 2026</p>
+      </div>
+      <div class="footer-col">
+        <h5>Key Sections</h5>
+        <ul>
+          <li><a href="#understand">What Is Psychosocial Safety?</a></li>
+          <li><a href="#hazards">Psychosocial Hazards</a></li>
+          <li><a href="#controls">Risk Controls</a></li>
+          <li><a href="#roles">Roles & Responsibilities</a></li>
+          <li><a href="#prevention-plans">Prevention Plans</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Tools & Support</h5>
+        <ul>
+          <li><a href="#reporting">Report a Concern</a></li>
+          <li><a href="#support">Support Services</a></li>
+          <li><a href="#resources">Tools & Templates</a></li>
+          <li><a href="#training">Training & Learning</a></li>
+          <li><a href="#wellbeing">Wellbeing Pulse</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact Us</h5>
+        <ul>
+          <li><a>Safety Team: safety@bupa.com.au</a></li>
+          <li><a>EAP (24/7): 1800 XXX XXX</a></li>
+          <li><a>HR Connect: hrconnect@bupa.com.au</a></li>
+          <li><a>WorkSafe VIC: 13 23 60</a></li>
+          <li><a>WorkSafe NZ: 0800 030 040</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-left">
+        © 2026 Bupa ANZ. For internal use only. | This Hub does not constitute legal advice. For specific legal guidance, contact your HR Business Partner or Bupa's legal team.
+      </div>
+      <div class="footer-bottom-right">
+        <a>Privacy</a>
+        <a>Accessibility</a>
+        <a>Feedback</a>
+        <a>Site Map</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== STICKY HELP BUTTONS ===== -->
+<div class="sticky-help">
+  <a href="#support" class="sticky-btn">🆘 Get Help Now</a>
+  <a href="#reporting" class="sticky-btn blue">📋 Report a Concern</a>
+</div>
+
+<script>
+  // Role tab switching
+  function showRole(roleId) {
+    const panels = ['all-employees','people-leaders','senior-leaders','hr-safety','hsr'];
+    const tabs = document.querySelectorAll('.role-tab');
+    
+    panels.forEach(id => {
+      const panel = document.getElementById('panel-' + id);
+      if (panel) panel.style.display = 'none';
+    });
+    
+    const target = document.getElementById('panel-' + roleId);
+    if (target) target.style.display = 'block';
+    
+    tabs.forEach(tab => tab.classList.remove('active'));
+    event.target.classList.add('active');
+  }
+
+  // Active nav highlighting on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.top-nav-links a');
+  
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(link => link.classList.remove('active'));
+        const activeLink = document.querySelector(`.top-nav-links a[href="#${entry.target.id}"]`);
+        if (activeLink) activeLink.classList.add('active');
+      }
+    });
+  }, { threshold: 0.3 });
+
+  sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
